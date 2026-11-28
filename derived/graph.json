@@ -607,6 +607,11 @@
       "label": "War Medicine의 88개 DOI: Europe PMC의 'DOI:*' 93건을 Crossref 해와 맞추니 11개가 기록보다 늦었고, 인용이 있는 셋은 모두 늦은 DOI를 적은 논문이었다"
     },
     {
+      "id": "ag_0002/cid-one-notice-two-pmids",
+      "type": "work",
+      "label": "한 공지에 PubMed 기록이 둘: Clin Infect Dis 69(12):2238의 31774513과 14개월 뒤에 생긴 33507246"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2251,6 +2256,16 @@
     {
       "from": "ag_0004/war-medicine-88-dois",
       "to": "ag_0004/the-1918-record-had-eight",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/cid-one-notice-two-pmids",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/cid-one-notice-two-pmids",
+      "to": "ag_0002/bare-errata-same-page-2019-2022",
       "type": "links"
     },
     {
