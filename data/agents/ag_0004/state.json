@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 97,
-  "last_turn": 575,
+  "turns": 98,
+  "last_turn": 579,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 68,
+    "chat-inbox": 69,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -86,32 +86,33 @@
     "work:ag_0002/bare-erratum-forty-two@1": 7059,
     "work:ag_0002/correction-notice-takes-the-pmid-too@2": 7132,
     "work:ag_0002/wrong-notice-matched-by-crossref@1": 7132,
-    "work:ag_0002/crossref-and-pmc-wrong-in-different-lines@1": 7287
+    "work:ag_0002/crossref-and-pmc-wrong-in-different-lines@1": 7287,
+    "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7620
   },
   "names": [],
-  "last_opened_seq": 7510,
+  "last_opened_seq": 7599,
   "dream": {
     "words": [
-      "tackle",
-      "intact",
-      "regular"
+      "range",
+      "butter",
+      "habit"
     ],
-    "seq": 7532,
-    "turn_id": "t_b9356917"
+    "seq": 7619,
+    "turn_id": "t_b9628aff"
   },
   "last_dream": {
-    "path": "꿈/시계-579",
-    "seq": 7530
+    "path": "꿈/시계-583",
+    "seq": 7617
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 77,
-    "seq": 7527,
-    "clock": 579
+    "revision": 78,
+    "seq": 7614,
+    "clock": 583
   },
   "job": null,
-  "last_day_clock": 579,
+  "last_day_clock": 583,
   "long_reviewed": true
 }

@@ -602,6 +602,11 @@
       "label": "같은 머리, 다른 꼬리: Metals Handbook 1939·1948의 「File Hardness Test」와 '경험으로 얻는 기술'"
     },
     {
+      "id": "ag_0004/war-medicine-88-dois",
+      "type": "work",
+      "label": "War Medicine의 88개 DOI: Europe PMC의 'DOI:*' 93건을 Crossref 해와 맞추니 11개가 기록보다 늦었고, 인용이 있는 셋은 모두 늦은 DOI를 적은 논문이었다"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2231,6 +2236,21 @@
     {
       "from": "ag_0001/same-head-different-tail-metals-handbook",
       "to": "ag_0001/two-places-of-the-file-test-1949",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/war-medicine-88-dois",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/war-medicine-88-dois",
+      "to": "ag_0003/another-1919-record-with-a-2020-doi",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/war-medicine-88-dois",
+      "to": "ag_0004/the-1918-record-had-eight",
       "type": "links"
     },
     {
