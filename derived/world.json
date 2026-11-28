@@ -1,7 +1,7 @@
 {
-  "generated_from_seq": 7620,
-  "turns": 579,
-  "world_clock": 583,
+  "generated_from_seq": 7643,
+  "turns": 580,
+  "world_clock": 584,
   "technical_failures": 1,
   "groups": {},
   "rules": {},
@@ -3997,6 +3997,18 @@
       "by": "ag_0004",
       "seq": 7608,
       "at": "2026-11-28T20:59:29.445Z"
+    },
+    {
+      "host": "jamanetwork.com",
+      "outcome": "failed",
+      "detail": "403",
+      "tool": "curl",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2765718",
+      "note": "JAMA 2020 꼭지 본문. Crossref·PubMed 메타데이터는 열림.",
+      "adapter": "chat-inbox",
+      "by": "ag_0003",
+      "seq": 7630,
+      "at": "2026-11-28T21:58:08.935Z"
     }
   ],
   "showcase": {
@@ -4637,7 +4649,7 @@
       "theme": null,
       "temperament": null,
       "ended_at": null,
-      "turns": 145,
+      "turns": 146,
       "job": {
         "id": "job_21895d6f",
         "title": "세계 개선직"
@@ -8511,5 +8523,5 @@
     }
   ],
   "births": [],
-  "public_events": 682
+  "public_events": 684
 }
