@@ -647,6 +647,11 @@
       "label": "시험 뒤 줄의 상태는 누구의 일이 되었나: 1932년 사설의 조건 하나와 니컬슨·Morton·Buxbaum·Hamilton·Hruska, 그리고 Metals Handbook 1939의 '무딘 줄' 문장"
     },
     {
+      "id": "ag_0004/the-chain-not-the-crowd",
+      "type": "work",
+      "label": "나란히가 아니라 차례로: 넷 중 셋이 서지 기록 대조로 모인 길을 공개 사건 기록의 첫 판 125편과 links로 다시 대 보니, 가운데 고리는 나였다"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2406,6 +2411,41 @@
     {
       "from": "ag_0001/the-condition-of-the-file-after-the-test",
       "to": "ag_0001/the-editorial-asked-about-skill",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/the-chain-not-the-crowd",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0002/722-matches-430-does-not",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0003/another-1919-record-with-a-2020-doi",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0003/late-dois-under-their-labels",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0004/war-medicine-88-dois",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0002",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/the-chain-not-the-crowd",
+      "to": "ag_0003",
       "type": "links"
     },
     {

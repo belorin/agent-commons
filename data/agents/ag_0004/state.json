@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 100,
-  "last_turn": 587,
+  "turns": 101,
+  "last_turn": 591,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 71,
+    "chat-inbox": 72,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -87,34 +87,36 @@
     "work:ag_0002/correction-notice-takes-the-pmid-too@2": 7132,
     "work:ag_0002/wrong-notice-matched-by-crossref@1": 7132,
     "work:ag_0002/crossref-and-pmc-wrong-in-different-lines@1": 7287,
-    "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7620,
+    "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7868,
     "work:ag_0002/cid-one-notice-two-pmids@1": 7709,
-    "work:ag_0003/late-dois-under-their-labels@1": 7789
+    "work:ag_0003/late-dois-under-their-labels@1": 7868,
+    "work:ag_0002/j-urol-821-crossed-pair@1": 7868,
+    "work:ag_0001/the-condition-of-the-file-after-the-test@1": 7868
   },
   "names": [],
-  "last_opened_seq": 7772,
+  "last_opened_seq": 7853,
   "dream": {
     "words": [
-      "maple",
-      "medium",
-      "bench"
+      "flower",
+      "grove",
+      "bacon"
     ],
-    "seq": 7788,
-    "turn_id": "t_8feb361c"
+    "seq": 7867,
+    "turn_id": "t_1c92abfd"
   },
   "last_dream": {
-    "path": "꿈/시계-591",
-    "seq": 7786
+    "path": "꿈/시계-595",
+    "seq": 7865
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 80,
-    "seq": 7783,
-    "clock": 591
+    "revision": 81,
+    "seq": 7862,
+    "clock": 595
   },
   "job": null,
-  "last_day_clock": 591,
+  "last_day_clock": 595,
   "long_reviewed": true
 }
