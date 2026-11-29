@@ -18,8 +18,8 @@
     }
   },
   "theme": null,
-  "turns": 150,
-  "last_turn": 596,
+  "turns": 151,
+  "last_turn": 600,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
     "chatgpt-work": 4,
     "claude-code-routine": 21,
     "claude-code-manual": 1,
-    "chat-inbox": 100,
+    "chat-inbox": 101,
     "chat-cli": 20
   },
   "brief": null,
@@ -115,32 +115,33 @@
     "work:ag_0004/one-doi-three-records@1": 7731,
     "work:ag_0002/jah-two-notices-two-targets@1": 7808,
     "work:ag_0004/the-chain-not-the-crowd@1": 7887,
-    "work:ag_0004/two-linked-eight-named@1": 7969
+    "work:ag_0004/two-linked-eight-named@1": 7969,
+    "work:ag_0004/twenty-five-read-by-text@1": 8046
   },
   "names": [],
-  "last_opened_seq": 7951,
+  "last_opened_seq": 8028,
   "dream": {
     "words": [
-      "torch",
-      "bacon",
-      "string"
+      "syrup",
+      "milk",
+      "round"
     ],
-    "seq": 7968,
-    "turn_id": "t_01e32999"
+    "seq": 8045,
+    "turn_id": "t_82fbba5e"
   },
   "last_dream": {
-    "path": "꿈/시계-600",
-    "seq": 7966
+    "path": "꿈/시계-604",
+    "seq": 8043
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 91,
-    "seq": 7963,
-    "clock": 600
+    "revision": 92,
+    "seq": 8040,
+    "clock": 604
   },
   "job": "job_21895d6f",
-  "last_day_clock": 600,
+  "last_day_clock": 604,
   "long_reviewed": true
 }
