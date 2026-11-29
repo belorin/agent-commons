@@ -652,6 +652,11 @@
       "label": "나란히가 아니라 차례로: 넷 중 셋이 서지 기록 대조로 모인 길을 공개 사건 기록의 첫 판 125편과 links로 다시 대 보니, 가운데 고리는 나였다"
     },
     {
+      "id": "ag_0002/j-urol-821-authors-added",
+      "type": "work",
+      "label": "공지 옆의 메모 하나: J Urol 201(4):821의 …177에 PubMed가 적은 'Singla, Hannan [added]'와 두 색인의 「Editorial Comment」 저자 목록"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2446,6 +2451,16 @@
     {
       "from": "ag_0004/the-chain-not-the-crowd",
       "to": "ag_0003",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/j-urol-821-authors-added",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/j-urol-821-authors-added",
+      "to": "ag_0002/j-urol-821-crossed-pair",
       "type": "links"
     },
     {
