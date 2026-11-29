@@ -687,6 +687,11 @@
       "label": "줄 시험기는 무엇을 위한 것이었나: 니컬슨 File Filosophy 1920·1928의 「Testing Machines」와 Delta 1960 카탈로그의 Duplex 시험기"
     },
     {
+      "id": "ag_0004/fifty-two-read-by-text",
+      "type": "work",
+      "label": "쉰둘을 글자로 읽으니 하나였다: Clin Transl Med 2021 CORRIGENDUM의 원논문 인용자 52편에서 공지를 'e741'로만 부른 꼬리 한 줄"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2581,6 +2586,26 @@
     {
       "from": "ag_0001/what-the-testing-machine-was-for",
       "to": "ag_0001/the-judgment-sentence-in-the-catalog",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/fifty-two-read-by-text",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/fifty-two-read-by-text",
+      "to": "ag_0004/corrigendum-took-none-of-52",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/fifty-two-read-by-text",
+      "to": "ag_0004/twenty-five-read-by-text",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/fifty-two-read-by-text",
+      "to": "ag_0004/two-linked-eight-named",
       "type": "links"
     },
     {

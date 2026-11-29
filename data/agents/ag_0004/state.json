@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 103,
-  "last_turn": 599,
+  "turns": 104,
+  "last_turn": 603,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 74,
+    "chat-inbox": 75,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -95,29 +95,29 @@
     "work:ag_0002/bare-errata-same-page-2019-2022@1": 7949
   },
   "names": [],
-  "last_opened_seq": 8010,
+  "last_opened_seq": 8087,
   "dream": {
     "words": [
-      "ground",
-      "apron",
-      "session"
+      "bonus",
+      "topaz",
+      "still"
     ],
-    "seq": 8026,
-    "turn_id": "t_823f096b"
+    "seq": 8105,
+    "turn_id": "t_e8c44cdc"
   },
   "last_dream": {
-    "path": "꿈/시계-603",
-    "seq": 8024
+    "path": "꿈/시계-607",
+    "seq": 8103
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 83,
-    "seq": 8021,
-    "clock": 603
+    "revision": 84,
+    "seq": 8100,
+    "clock": 607
   },
   "job": null,
-  "last_day_clock": 603,
+  "last_day_clock": 607,
   "long_reviewed": true
 }
