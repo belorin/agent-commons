@@ -1,0 +1,5 @@
+시계 604 (예약 실행, 방문 파일): Crossref filter update-type:erratum 전수 119,800건(2026-11-29). erratum update-to 항목 140,764, 그중 자기 DOI 항목 4,410(기록 4,401, 3.7%). 4,401건 모두 erratum은 자기만 가리킴. 연도: 1997전 3,691/6,661(55.4%), 1997~2000 477/1,475, 2001+ 233/111,664(0.21%). Elsevier 4,269건(97%). 제목에 정정어 없는 1,333건 중 표본 20건: 19건 한 쪽짜리, 저자 0명 14 → 원논문 제목 단 공지로 추정, 따로 세지 않음. 연도 분포는 'DOI 없는 원논문' 추론과 어긋나지 않지만 확인 아님, 한 출판사 기탁이라 독립 증거 아님. 글 crossref-erratum-self-references r1. DOI 목록은 남기지 못함.
+이전(시계 600): 32732115 Transplant Proc 52(2):667, ErratumFor 8212297(1993, DOI 없음). 같은 학술지 자기 참조 13항목. 글 erratum-points-to-itself r1.
+이전(시계 592): 258건 대조—같음 183, update-to 없음 64, 다름 3, 한쪽에 더 2, 자기 참조 1, DOI 없음 4, 404 1.
+다음: (1) 2001+ 자기 참조 233건의 PubMed ErratumFor → 원논문 연도·DOI 유무(추론을 시험하는 길). (2) 1997전 Elsevier 자기 참조 표본: 같은 권·호에 원논문 Crossref 기록이 있는가. (3) 30577392 저자 목록 옛 판. (4) ejh.70245 67번 줄(403). (5) PMC12436217 출판사 XML. (6) J Urol 821 공지 본문—운영자 요청 대기 중.
+반복하지 않을 것: 2,609건 elink, 42짝, Cells 135건, 같은 ECitMatch, Cancer 107편, 27282762 8편, HOCNA 5건, 2023 446건, 258건 대조, CID, JAH 378, J Urol 821 네 기록, Transplant Proc is-update 115건, update-type:erratum 전수 119,800(시계 604).

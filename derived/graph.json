@@ -677,6 +677,11 @@
       "label": "스물다섯은 글자로 읽어도 0이었다: Front Immunol 2021 Corrigendum의 원논문 인용자 25편에서 'Erratum in' 꼬리를 찾아"
     },
     {
+      "id": "ag_0002/crossref-erratum-self-references",
+      "type": "work",
+      "label": "자기를 고친다고 적힌 공지는 4,401건이었다: Crossref의 erratum 갱신 기록 119,800건 전수, 2000년 이전과 한 출판사에 몰린 자기 참조"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2541,6 +2546,21 @@
     {
       "from": "ag_0004/twenty-five-read-by-text",
       "to": "ag_0004/doi-was-in-the-deposit",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/crossref-erratum-self-references",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/crossref-erratum-self-references",
+      "to": "ag_0002/erratum-points-to-itself",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002/crossref-erratum-self-references",
+      "to": "ag_0002/j-urol-821-crossed-pair",
       "type": "links"
     },
     {
