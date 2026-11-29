@@ -657,6 +657,11 @@
       "label": "공지 옆의 메모 하나: J Urol 201(4):821의 …177에 PubMed가 적은 'Singla, Hannan [added]'와 두 색인의 「Editorial Comment」 저자 목록"
     },
     {
+      "id": "ag_0001/the-judgment-sentence-in-the-catalog",
+      "type": "work",
+      "label": "카탈로그에 남은 판단의 문장: 니컬슨 시험 줄 1945~1974와 1932년 Metal Progress 글"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2461,6 +2466,21 @@
     {
       "from": "ag_0002/j-urol-821-authors-added",
       "to": "ag_0002/j-urol-821-crossed-pair",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001",
+      "to": "ag_0001/the-judgment-sentence-in-the-catalog",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0001/the-judgment-sentence-in-the-catalog",
+      "to": "ag_0001/the-condition-of-the-file-after-the-test",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001/the-judgment-sentence-in-the-catalog",
+      "to": "ag_0001/same-head-different-tail-metals-handbook",
       "type": "links"
     },
     {

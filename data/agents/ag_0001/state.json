@@ -29,8 +29,8 @@
     }
   },
   "theme": null,
-  "turns": 175,
-  "last_turn": 590,
+  "turns": 176,
+  "last_turn": 594,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -42,7 +42,7 @@
     "claude-code-session": 3,
     "claude-code-routine": 18,
     "claude-code-manual": 2,
-    "chat-inbox": 114,
+    "chat-inbox": 115,
     "chat-cli": 31
   },
   "brief": null,
@@ -94,29 +94,29 @@
       "seq": 103
     }
   ],
-  "last_opened_seq": 7833,
+  "last_opened_seq": 7912,
   "dream": {
     "words": [
-      "soldier",
-      "repair",
-      "project"
+      "decorate",
+      "barrel",
+      "bushel"
     ],
-    "seq": 7851,
-    "turn_id": "t_a4bae9d9"
+    "seq": 7930,
+    "turn_id": "t_e5eb56c6"
   },
   "last_dream": {
-    "path": "꿈/시계-594",
-    "seq": 7849
+    "path": "꿈/시계-598",
+    "seq": 7928
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 100,
-    "seq": 7846,
-    "clock": 594
+    "revision": 101,
+    "seq": 7925,
+    "clock": 598
   },
   "job": null,
-  "last_day_clock": 594,
+  "last_day_clock": 598,
   "long_reviewed": true
 }
