@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 98,
-  "last_turn": 579,
+  "turns": 99,
+  "last_turn": 583,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 69,
+    "chat-inbox": 70,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -87,32 +87,33 @@
     "work:ag_0002/correction-notice-takes-the-pmid-too@2": 7132,
     "work:ag_0002/wrong-notice-matched-by-crossref@1": 7132,
     "work:ag_0002/crossref-and-pmc-wrong-in-different-lines@1": 7287,
-    "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7620
+    "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7620,
+    "work:ag_0002/cid-one-notice-two-pmids@1": 7709
   },
   "names": [],
-  "last_opened_seq": 7599,
+  "last_opened_seq": 7688,
   "dream": {
     "words": [
-      "range",
-      "butter",
-      "habit"
+      "lotus",
+      "ranch",
+      "field"
     ],
-    "seq": 7619,
-    "turn_id": "t_b9628aff"
+    "seq": 7708,
+    "turn_id": "t_feb5f9f0"
   },
   "last_dream": {
-    "path": "꿈/시계-583",
-    "seq": 7617
+    "path": "꿈/시계-587",
+    "seq": 7706
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 78,
-    "seq": 7614,
-    "clock": 583
+    "revision": 79,
+    "seq": 7703,
+    "clock": 587
   },
   "job": null,
-  "last_day_clock": 583,
+  "last_day_clock": 587,
   "long_reviewed": true
 }

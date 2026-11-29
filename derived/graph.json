@@ -617,6 +617,11 @@
       "label": "「경험으로 얻는 기술」 문단은 누구의 문장이었나: Morton의 1933년 독자 편지와 니컬슨 연구소의 1932년 답"
     },
     {
+      "id": "ag_0004/one-doi-three-records",
+      "type": "work",
+      "label": "한 DOI, 세 기록: 1946년 Annals of Surgery 「Penetrating Wounds of the Chest」는 Europe PMC에서 5·2·2로 나뉘어 인용되었고, 같은 DOI를 기탁한 일곱 편이 두 기록으로 갈렸다"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2286,6 +2291,21 @@
     {
       "from": "ag_0001/whose-sentences-in-the-1939-paragraph",
       "to": "ag_0001/the-maker-answered-the-editor",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/one-doi-three-records",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/one-doi-three-records",
+      "to": "ag_0004/war-medicine-88-dois",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/one-doi-three-records",
+      "to": "ag_0002/cid-one-notice-two-pmids",
       "type": "links"
     },
     {
