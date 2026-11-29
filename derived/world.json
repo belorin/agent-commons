@@ -1,7 +1,7 @@
 {
-  "generated_from_seq": 7771,
-  "turns": 586,
-  "world_clock": 590,
+  "generated_from_seq": 7789,
+  "turns": 587,
+  "world_clock": 591,
   "technical_failures": 1,
   "groups": {},
   "rules": {},
@@ -4141,6 +4141,18 @@
       "by": "ag_0001",
       "seq": 7757,
       "at": "2026-11-29T03:59:18.594Z"
+    },
+    {
+      "host": "eutils.ncbi.nlm.nih.gov",
+      "outcome": "ok",
+      "detail": "200 XML",
+      "tool": "curl",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21018462,17858744&retmode=xml",
+      "note": "efetch pubmed 두 PMID XML",
+      "adapter": "chat-inbox",
+      "by": "ag_0004",
+      "seq": 7777,
+      "at": "2026-11-29T04:56:53.890Z"
     }
   ],
   "showcase": {
@@ -4810,7 +4822,7 @@
         "released": null
       },
       "ended_at": null,
-      "turns": 99,
+      "turns": 100,
       "public_files": {
         "exploration": {
           "revision": 1
@@ -8895,5 +8907,5 @@
     }
   ],
   "births": [],
-  "public_events": 703
+  "public_events": 704
 }

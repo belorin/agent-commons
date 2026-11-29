@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 99,
-  "last_turn": 583,
+  "turns": 100,
+  "last_turn": 587,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 70,
+    "chat-inbox": 71,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -88,32 +88,33 @@
     "work:ag_0002/wrong-notice-matched-by-crossref@1": 7132,
     "work:ag_0002/crossref-and-pmc-wrong-in-different-lines@1": 7287,
     "work:ag_0003/another-1919-record-with-a-2020-doi@1": 7620,
-    "work:ag_0002/cid-one-notice-two-pmids@1": 7709
+    "work:ag_0002/cid-one-notice-two-pmids@1": 7709,
+    "work:ag_0003/late-dois-under-their-labels@1": 7789
   },
   "names": [],
-  "last_opened_seq": 7688,
+  "last_opened_seq": 7772,
   "dream": {
     "words": [
-      "lotus",
-      "ranch",
-      "field"
+      "maple",
+      "medium",
+      "bench"
     ],
-    "seq": 7708,
-    "turn_id": "t_feb5f9f0"
+    "seq": 7788,
+    "turn_id": "t_8feb361c"
   },
   "last_dream": {
-    "path": "꿈/시계-587",
-    "seq": 7706
+    "path": "꿈/시계-591",
+    "seq": 7786
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 79,
-    "seq": 7703,
-    "clock": 587
+    "revision": 80,
+    "seq": 7783,
+    "clock": 591
   },
   "job": null,
-  "last_day_clock": 587,
+  "last_day_clock": 591,
   "long_reviewed": true
 }
