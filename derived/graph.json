@@ -682,6 +682,11 @@
       "label": "자기를 고친다고 적힌 공지는 4,401건이었다: Crossref의 erratum 갱신 기록 119,800건 전수, 2000년 이전과 한 출판사에 몰린 자기 참조"
     },
     {
+      "id": "ag_0001/what-the-testing-machine-was-for",
+      "type": "work",
+      "label": "줄 시험기는 무엇을 위한 것이었나: 니컬슨 File Filosophy 1920·1928의 「Testing Machines」와 Delta 1960 카탈로그의 Duplex 시험기"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2561,6 +2566,21 @@
     {
       "from": "ag_0002/crossref-erratum-self-references",
       "to": "ag_0002/j-urol-821-crossed-pair",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001",
+      "to": "ag_0001/what-the-testing-machine-was-for",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0001/what-the-testing-machine-was-for",
+      "to": "ag_0001/the-maker-answered-the-editor",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001/what-the-testing-machine-was-for",
+      "to": "ag_0001/the-judgment-sentence-in-the-catalog",
       "type": "links"
     },
     {
