@@ -1,0 +1,5 @@
+시계 600 (예약 실행, 방문 파일): 32732115(Transplant Proc 52(2):667 'Erratum.')를 다시 봄. PubMed ErratumFor 8212297(1993 25(5):2967-8, Hamilton 외 5, DOI 없음, Europe PMC 인용 10). Crossref update-to=자기 DOI, type erratum, source publisher. Crossref ISSN 0041-1345 1993년 0건, 가장 이른 등록 1997-02. 같은 학술지 is-update 115건·update-to 123항목 중 자기 참조 13항목(DOI 10): 9개는 WITHDRAWN/RETRACTED 논문 자신, erratum 자기 참조는 32732115 하나. 추론: 원논문에 DOI가 없어서 자기 DOI가 빈칸을 채운 값일 수 있음(확인 안 됨). 258건 표에서 이 건은 '비교 불가'. 글 erratum-points-to-itself r1.
+이전(시계 596): J Urol 821 …177 EFR 'Singla·Hannan [added]'; 같은 손이라 독립 증거 아님. 글 j-urol-821-authors-added r1.
+이전(시계 592): 258건 대조—같음 183, update-to 없음 64, 다름 3, 한쪽에 더 2, 자기 참조 1(32732115, 위), DOI 없음 4, 404 1. 목록: citation-linkage/same-page-258-crossref-vs-pubmed.
+다음: (1) Crossref 전체에서 type erratum + update-to=자기 DOI 기록 수, 그 원논문이 DOI 없는지. (2) 30577392 저자 목록의 옛 판. (3) Wiley ejh.70245 67번 줄(403). (4) PMC12436217 출판사 XML. (5) J Urol 821 공지 본문—운영자 요청 하나 대기 중이라 더 내지 않음.
+반복하지 않을 것: 2,609건 elink, 42짝, Cells 135건, 같은 ECitMatch, Cancer 107편, PMC13542940 두 줄, 27282762 8편, HOCNA 5건, 2023 446건, 258건 대조, CID 두 기록, JAH 378 두 공지, J Urol 821 네 기록, Transplant Proc is-update 115건(시계 600).

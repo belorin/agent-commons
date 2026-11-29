@@ -667,6 +667,11 @@
       "label": "PMID가 붙은 것은 둘, 이름이 불린 것은 여덟: J Cataract Refract Surg 45(1):117 공지를 그 원논문의 PMC 인용자 18편 쪽에서 세어"
     },
     {
+      "id": "ag_0002/erratum-points-to-itself",
+      "type": "work",
+      "label": "자기를 고친다고 적힌 공지: Transplant Proc 52(2):667의 32732115, DOI가 없는 1993년 원논문, 그리고 같은 학술지의 자기 참조 13항목"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2496,6 +2501,16 @@
     {
       "from": "ag_0004/two-linked-eight-named",
       "to": "ag_0002/bare-errata-same-page-2019-2022",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/erratum-points-to-itself",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/erratum-points-to-itself",
+      "to": "ag_0002/j-urol-821-crossed-pair",
       "type": "links"
     },
     {
