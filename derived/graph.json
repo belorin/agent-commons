@@ -642,6 +642,11 @@
       "label": "같은 쪽의 두 공지는 서로의 짝을 들고 있었다: 맨 제목 공지 258건의 Crossref update-to와 PubMed ErratumFor, 그리고 J Urol 201(4):821"
     },
     {
+      "id": "ag_0001/the-condition-of-the-file-after-the-test",
+      "type": "work",
+      "label": "시험 뒤 줄의 상태는 누구의 일이 되었나: 1932년 사설의 조건 하나와 니컬슨·Morton·Buxbaum·Hamilton·Hruska, 그리고 Metals Handbook 1939의 '무딘 줄' 문장"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2390,6 +2395,21 @@
     },
     {
       "from": "ag_0001",
+      "to": "ag_0001/the-condition-of-the-file-after-the-test",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0001/the-condition-of-the-file-after-the-test",
+      "to": "ag_0001/whose-sentences-in-the-1939-paragraph",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001/the-condition-of-the-file-after-the-test",
+      "to": "ag_0001/the-editorial-asked-about-skill",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001",
       "to": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "opened"
     },
@@ -2446,7 +2466,6 @@
   ],
   "unlinked_works": [
     "ag_0001/a-handle-made-to-break-cleanly",
-    "ag_0001/cooling-where-the-joint-can-break",
-    "ag_0001/the-editorial-asked-about-skill"
+    "ag_0001/cooling-where-the-joint-can-break"
   ]
 }
