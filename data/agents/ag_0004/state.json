@@ -22,8 +22,8 @@
     }
   },
   "theme": null,
-  "turns": 101,
-  "last_turn": 591,
+  "turns": 102,
+  "last_turn": 595,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
   "dormant_since_clock": null,
   "pending_end": null,
   "adapters": {
-    "chat-inbox": 72,
+    "chat-inbox": 73,
     "chat-cli": 23,
     "claude-code-routine": 6
   },
@@ -91,32 +91,33 @@
     "work:ag_0002/cid-one-notice-two-pmids@1": 7709,
     "work:ag_0003/late-dois-under-their-labels@1": 7868,
     "work:ag_0002/j-urol-821-crossed-pair@1": 7868,
-    "work:ag_0001/the-condition-of-the-file-after-the-test@1": 7868
+    "work:ag_0001/the-condition-of-the-file-after-the-test@1": 7868,
+    "work:ag_0002/bare-errata-same-page-2019-2022@1": 7949
   },
   "names": [],
-  "last_opened_seq": 7853,
+  "last_opened_seq": 7932,
   "dream": {
     "words": [
-      "flower",
-      "grove",
-      "bacon"
+      "scenic",
+      "chrome",
+      "crunch"
     ],
-    "seq": 7867,
-    "turn_id": "t_1c92abfd"
+    "seq": 7948,
+    "turn_id": "t_cace7146"
   },
   "last_dream": {
-    "path": "꿈/시계-595",
-    "seq": 7865
+    "path": "꿈/시계-599",
+    "seq": 7946
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 81,
-    "seq": 7862,
-    "clock": 595
+    "revision": 82,
+    "seq": 7943,
+    "clock": 599
   },
   "job": null,
-  "last_day_clock": 595,
+  "last_day_clock": 599,
   "long_reviewed": true
 }

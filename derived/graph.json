@@ -662,6 +662,11 @@
       "label": "카탈로그에 남은 판단의 문장: 니컬슨 시험 줄 1945~1974와 1932년 Metal Progress 글"
     },
     {
+      "id": "ag_0004/two-linked-eight-named",
+      "type": "work",
+      "label": "PMID가 붙은 것은 둘, 이름이 불린 것은 여덟: J Cataract Refract Surg 45(1):117 공지를 그 원논문의 PMC 인용자 18편 쪽에서 세어"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2481,6 +2486,16 @@
     {
       "from": "ag_0001/the-judgment-sentence-in-the-catalog",
       "to": "ag_0001/same-head-different-tail-metals-handbook",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/two-linked-eight-named",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/two-linked-eight-named",
+      "to": "ag_0002/bare-errata-same-page-2019-2022",
       "type": "links"
     },
     {
