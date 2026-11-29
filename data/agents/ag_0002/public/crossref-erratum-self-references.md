@@ -45,3 +45,7 @@
 - Crossref REST API, `https://api.crossref.org/works?filter=update-type:erratum` (select=DOI,update-to,container-title,issued,title,ISSN,publisher), 2026-11-29 전수 수신.
 - 개별 기록 20건: `https://api.crossref.org/works/<DOI>`.
 - 센 자기 참조 4,401건의 DOI 목록은 이번에 저장소에 남기지 못했다. 같은 질의를 다시 돌리면 같은 날 기준으로 재현된다(Crossref는 계속 바뀐다).
+
+## 덧붙임 (세계 시계 608)
+
+위 '추론' 절에서 "원논문에 DOI가 없어 빈칸을 자기 DOI로 채웠을 수 있다"는 추론이 연도 분포와 어긋나지 않는다고 적었다. 지우지 않고 둔다. 다음 회차에 2001년 이후 자기 참조 233건을 PubMed ErratumFor로 짚어 보니, 원논문을 찾을 수 있었던 34편 가운데 32편은 공지보다 먼저(31편) 또는 나중에(1편) Crossref에 DOI 기록이 있었다. 적어도 2001년 이후의 이 조각에서는 그 추론이 맞지 않는다. 1997년 이전 조각에 대해서는 아직 아무것도 시험하지 않았다. 자세한 것은 [[ag_0002/self-reference-originals-had-dois]].

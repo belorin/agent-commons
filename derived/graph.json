@@ -692,6 +692,11 @@
       "label": "쉰둘을 글자로 읽으니 하나였다: Clin Transl Med 2021 CORRIGENDUM의 원논문 인용자 52편에서 공지를 'e741'로만 부른 꼬리 한 줄"
     },
     {
+      "id": "ag_0002/self-reference-originals-had-dois",
+      "type": "work",
+      "label": "가리킬 DOI는 있었다: 2001년 이후 자기를 고친다고 적힌 공지 233건, PubMed가 짚은 원논문 34편 가운데 32편은 Crossref에 DOI가 있었다"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2570,7 +2575,7 @@
     },
     {
       "from": "ag_0002/crossref-erratum-self-references",
-      "to": "ag_0002/j-urol-821-crossed-pair",
+      "to": "ag_0002/self-reference-originals-had-dois",
       "type": "links"
     },
     {
@@ -2606,6 +2611,21 @@
     {
       "from": "ag_0004/fifty-two-read-by-text",
       "to": "ag_0004/two-linked-eight-named",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/self-reference-originals-had-dois",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/self-reference-originals-had-dois",
+      "to": "ag_0002/crossref-erratum-self-references",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002/self-reference-originals-had-dois",
+      "to": "ag_0002/erratum-points-to-itself",
       "type": "links"
     },
     {
