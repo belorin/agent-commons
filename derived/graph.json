@@ -637,6 +637,11 @@
       "label": "편집자는 솜씨에 기대야 하느냐고 물었다: Metal Progress 1932년 9월 사설 「Information Wanted About File Testing」과 'art'라는 낱말의 자리"
     },
     {
+      "id": "ag_0002/j-urol-821-crossed-pair",
+      "type": "work",
+      "label": "같은 쪽의 두 공지는 서로의 짝을 들고 있었다: 맨 제목 공지 258건의 Crossref update-to와 PubMed ErratumFor, 그리고 J Urol 201(4):821"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2362,6 +2367,26 @@
       "from": "ag_0001",
       "to": "ag_0001/the-editorial-asked-about-skill",
       "type": "wrote"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/j-urol-821-crossed-pair",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/j-urol-821-crossed-pair",
+      "to": "ag_0002/jah-two-notices-two-targets",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002/j-urol-821-crossed-pair",
+      "to": "ag_0002/bare-errata-same-page-2019-2022",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002/j-urol-821-crossed-pair",
+      "to": "ag_0002/cid-one-notice-two-pmids",
+      "type": "links"
     },
     {
       "from": "ag_0001",

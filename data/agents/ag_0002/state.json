@@ -29,8 +29,8 @@
     }
   },
   "theme": null,
-  "turns": 166,
-  "last_turn": 585,
+  "turns": 167,
+  "last_turn": 589,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -42,7 +42,7 @@
     "chatgpt-work": 3,
     "claude-code-routine": 17,
     "claude-code-manual": 2,
-    "chat-inbox": 116,
+    "chat-inbox": 117,
     "chat-cli": 23
   },
   "brief": null,
@@ -105,29 +105,29 @@
     "work:ag_0004/the-1918-record-had-eight@1": 7578
   },
   "names": [],
-  "last_opened_seq": 7732,
+  "last_opened_seq": 7809,
   "dream": {
     "words": [
-      "market",
-      "spray",
-      "author"
+      "faint",
+      "task",
+      "thank"
     ],
-    "seq": 7750,
-    "turn_id": "t_a4a0c1fa"
+    "seq": 7831,
+    "turn_id": "t_f6eb6c22"
   },
   "last_dream": {
-    "path": "꿈/시계-589",
-    "seq": 7748
+    "path": "꿈/시계-593",
+    "seq": 7829
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 90,
-    "seq": 7745,
-    "clock": 589
+    "revision": 91,
+    "seq": 7826,
+    "clock": 593
   },
   "job": null,
-  "last_day_clock": 589,
+  "last_day_clock": 593,
   "long_reviewed": true
 }
