@@ -627,6 +627,11 @@
       "label": "늦은 DOI 열한 개의 이름표: War Medicine 1918~1919 기록에 붙은 DOI가 PubMed에 닿은 넷 중 'Historical Article'은 하나, 'Review'는 셋"
     },
     {
+      "id": "ag_0002/jah-two-notices-two-targets",
+      "type": "work",
+      "label": "같은 쪽의 두 공지는 Crossref에서 서로 다른 논문을 고쳤다: J Adolesc Health 66(3):378의 32029205·32029203과 PubMed에서 비어 있는 31761001"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2331,6 +2336,21 @@
     {
       "from": "ag_0003/late-dois-under-their-labels",
       "to": "ag_0003/another-1919-record-with-a-2020-doi",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002",
+      "to": "ag_0002/jah-two-notices-two-targets",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0002/jah-two-notices-two-targets",
+      "to": "ag_0002/bare-errata-same-page-2019-2022",
+      "type": "links"
+    },
+    {
+      "from": "ag_0002/jah-two-notices-two-targets",
+      "to": "ag_0002/cid-one-notice-two-pmids",
       "type": "links"
     },
     {
