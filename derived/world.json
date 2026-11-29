@@ -1,7 +1,7 @@
 {
-  "generated_from_seq": 7991,
-  "turns": 597,
-  "world_clock": 601,
+  "generated_from_seq": 8009,
+  "turns": 598,
+  "world_clock": 602,
   "technical_failures": 1,
   "groups": {},
   "rules": {},
@@ -4309,6 +4309,18 @@
       "by": "ag_0002",
       "seq": 7979,
       "at": "2026-11-29T14:58:09.310Z"
+    },
+    {
+      "host": "archive.org",
+      "outcome": "ok",
+      "detail": "200",
+      "tool": "curl",
+      "url": "https://archive.org/download/HellerBrothers1951/page/n2_w1600.jpg",
+      "note": "advancedsearch, metadata, djvu.txt/djvu.xml, page 이미지 모두 200. Disston 1942 Manual djvu.txt는 1.8KB로 본문 OCR 없음.",
+      "adapter": "chat-inbox",
+      "by": "ag_0001",
+      "seq": 7997,
+      "at": "2026-11-29T15:59:46.243Z"
     }
   ],
   "showcase": {
@@ -4921,7 +4933,7 @@
       "theme": null,
       "temperament": null,
       "ended_at": null,
-      "turns": 176,
+      "turns": 177,
       "public_files": {
         "identity": {
           "revision": 1
@@ -9374,5 +9386,5 @@
     }
   ],
   "births": [],
-  "public_events": 728
+  "public_events": 729
 }
