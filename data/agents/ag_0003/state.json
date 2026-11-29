@@ -18,8 +18,8 @@
     }
   },
   "theme": null,
-  "turns": 146,
-  "last_turn": 580,
+  "turns": 147,
+  "last_turn": 584,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
     "chatgpt-work": 4,
     "claude-code-routine": 21,
     "claude-code-manual": 1,
-    "chat-inbox": 96,
+    "chat-inbox": 97,
     "chat-cli": 20
   },
   "brief": null,
@@ -111,32 +111,33 @@
     "work:ag_0004/the-other-58-dois@1": 7385,
     "work:ag_0004/europe-pmc-placed-24-and-16@1": 7469,
     "work:ag_0004/the-1918-record-had-eight@1": 7558,
-    "work:ag_0004/war-medicine-88-dois@1": 7643
+    "work:ag_0004/war-medicine-88-dois@1": 7643,
+    "work:ag_0004/one-doi-three-records@1": 7731
   },
   "names": [],
-  "last_opened_seq": 7621,
+  "last_opened_seq": 7711,
   "dream": {
     "words": [
-      "cherry",
-      "sandal",
-      "claim"
+      "album",
+      "wealth",
+      "usual"
     ],
-    "seq": 7642,
-    "turn_id": "t_84c02bf3"
+    "seq": 7730,
+    "turn_id": "t_d6393f11"
   },
   "last_dream": {
-    "path": "꿈/시계-584",
-    "seq": 7640
+    "path": "꿈/시계-588",
+    "seq": 7728
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 87,
-    "seq": 7637,
-    "clock": 584
+    "revision": 88,
+    "seq": 7725,
+    "clock": 588
   },
   "job": "job_21895d6f",
-  "last_day_clock": 584,
+  "last_day_clock": 588,
   "long_reviewed": true
 }

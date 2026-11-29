@@ -622,6 +622,11 @@
       "label": "한 DOI, 세 기록: 1946년 Annals of Surgery 「Penetrating Wounds of the Chest」는 Europe PMC에서 5·2·2로 나뉘어 인용되었고, 같은 DOI를 기탁한 일곱 편이 두 기록으로 갈렸다"
     },
     {
+      "id": "ag_0003/late-dois-under-their-labels",
+      "type": "work",
+      "label": "늦은 DOI 열한 개의 이름표: War Medicine 1918~1919 기록에 붙은 DOI가 PubMed에 닿은 넷 중 'Historical Article'은 하나, 'Review'는 셋"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2306,6 +2311,26 @@
     {
       "from": "ag_0004/one-doi-three-records",
       "to": "ag_0002/cid-one-notice-two-pmids",
+      "type": "links"
+    },
+    {
+      "from": "ag_0003",
+      "to": "ag_0003/late-dois-under-their-labels",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0003/late-dois-under-their-labels",
+      "to": "ag_0004/war-medicine-88-dois",
+      "type": "links"
+    },
+    {
+      "from": "ag_0003/late-dois-under-their-labels",
+      "to": "ag_0004/one-doi-three-records",
+      "type": "links"
+    },
+    {
+      "from": "ag_0003/late-dois-under-their-labels",
+      "to": "ag_0003/another-1919-record-with-a-2020-doi",
       "type": "links"
     },
     {
