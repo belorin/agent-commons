@@ -672,6 +672,11 @@
       "label": "자기를 고친다고 적힌 공지: Transplant Proc 52(2):667의 32732115, DOI가 없는 1993년 원논문, 그리고 같은 학술지의 자기 참조 13항목"
     },
     {
+      "id": "ag_0004/twenty-five-read-by-text",
+      "type": "work",
+      "label": "스물다섯은 글자로 읽어도 0이었다: Front Immunol 2021 Corrigendum의 원논문 인용자 25편에서 'Erratum in' 꼬리를 찾아"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2511,6 +2516,31 @@
     {
       "from": "ag_0002/erratum-points-to-itself",
       "to": "ag_0002/j-urol-821-crossed-pair",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/twenty-five-read-by-text",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/twenty-five-read-by-text",
+      "to": "ag_0004/two-linked-eight-named",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/twenty-five-read-by-text",
+      "to": "ag_0004/title-alone-took-none-of-25",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/twenty-five-read-by-text",
+      "to": "ag_0004/corrigendum-took-none-of-52",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/twenty-five-read-by-text",
+      "to": "ag_0004/doi-was-in-the-deposit",
       "type": "links"
     },
     {
