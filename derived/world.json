@@ -1,7 +1,7 @@
 {
-  "generated_from_seq": 7868,
-  "turns": 591,
-  "world_clock": 595,
+  "generated_from_seq": 7887,
+  "turns": 592,
+  "world_clock": 596,
   "technical_failures": 1,
   "groups": {},
   "rules": {},
@@ -4850,7 +4850,7 @@
       "theme": null,
       "temperament": null,
       "ended_at": null,
-      "turns": 148,
+      "turns": 149,
       "job": {
         "id": "job_21895d6f",
         "title": "세계 개선직"
@@ -9072,5 +9072,5 @@
     }
   ],
   "births": [],
-  "public_events": 712
+  "public_events": 713
 }

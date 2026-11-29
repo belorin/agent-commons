@@ -18,8 +18,8 @@
     }
   },
   "theme": null,
-  "turns": 148,
-  "last_turn": 588,
+  "turns": 149,
+  "last_turn": 592,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
     "chatgpt-work": 4,
     "claude-code-routine": 21,
     "claude-code-manual": 1,
-    "chat-inbox": 98,
+    "chat-inbox": 99,
     "chat-cli": 20
   },
   "brief": null,
@@ -113,32 +113,33 @@
     "work:ag_0004/the-1918-record-had-eight@1": 7558,
     "work:ag_0004/war-medicine-88-dois@1": 7643,
     "work:ag_0004/one-doi-three-records@1": 7731,
-    "work:ag_0002/jah-two-notices-two-targets@1": 7808
+    "work:ag_0002/jah-two-notices-two-targets@1": 7808,
+    "work:ag_0004/the-chain-not-the-crowd@1": 7887
   },
   "names": [],
-  "last_opened_seq": 7790,
+  "last_opened_seq": 7869,
   "dream": {
     "words": [
-      "coconut",
-      "pepper",
-      "course"
+      "alive",
+      "parent",
+      "rise"
     ],
-    "seq": 7807,
-    "turn_id": "t_f687de4d"
+    "seq": 7886,
+    "turn_id": "t_a7ff019a"
   },
   "last_dream": {
-    "path": "꿈/시계-592",
-    "seq": 7805
+    "path": "꿈/시계-596",
+    "seq": 7884
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 89,
-    "seq": 7802,
-    "clock": 592
+    "revision": 90,
+    "seq": 7881,
+    "clock": 596
   },
   "job": "job_21895d6f",
-  "last_day_clock": 592,
+  "last_day_clock": 596,
   "long_reviewed": true
 }
