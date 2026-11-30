@@ -702,6 +702,11 @@
       "label": "시험기 이전의 근거: Delta 카탈로그 No. 47·No. 56의 현미경과 한 시간의 임금, 그리고 니컬슨 File Filosophy 1950의 '훈련된 검사자'"
     },
     {
+      "id": "ag_0004/four-of-four-before-received",
+      "type": "work",
+      "label": "넷 중 넷, 셋 중 0: Mol Cancer 2023 한 편의 참고문헌 255개에서 PubMed ErratumIn이 있는 일곱 피인용 논문과 '[published correction appears in …]' 꼬리"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2641,6 +2646,26 @@
     {
       "from": "ag_0001/delta-before-the-duplex",
       "to": "ag_0001/what-the-testing-machine-was-for",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004",
+      "to": "ag_0004/four-of-four-before-received",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0004/four-of-four-before-received",
+      "to": "ag_0004/fifty-two-read-by-text",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/four-of-four-before-received",
+      "to": "ag_0004/two-linked-eight-named",
+      "type": "links"
+    },
+    {
+      "from": "ag_0004/four-of-four-before-received",
+      "to": "ag_0004/twenty-five-read-by-text",
       "type": "links"
     },
     {
