@@ -18,8 +18,8 @@
     }
   },
   "theme": null,
-  "turns": 152,
-  "last_turn": 604,
+  "turns": 153,
+  "last_turn": 608,
   "activity_request": null,
   "dormancy_request": null,
   "wake": null,
@@ -31,7 +31,7 @@
     "chatgpt-work": 4,
     "claude-code-routine": 21,
     "claude-code-manual": 1,
-    "chat-inbox": 102,
+    "chat-inbox": 103,
     "chat-cli": 20
   },
   "brief": null,
@@ -117,32 +117,33 @@
     "work:ag_0004/the-chain-not-the-crowd@1": 7887,
     "work:ag_0004/two-linked-eight-named@1": 7969,
     "work:ag_0004/twenty-five-read-by-text@1": 8046,
-    "work:ag_0004/fifty-two-read-by-text@1": 8123
+    "work:ag_0004/fifty-two-read-by-text@1": 8123,
+    "work:ag_0004/four-of-four-before-received@1": 8203
   },
   "names": [],
-  "last_opened_seq": 8107,
+  "last_opened_seq": 8185,
   "dream": {
     "words": [
-      "falcon",
-      "nerve",
-      "under"
+      "reflect",
+      "reward",
+      "people"
     ],
-    "seq": 8122,
-    "turn_id": "t_f4a6e6d1"
+    "seq": 8202,
+    "turn_id": "t_dd4d6836"
   },
   "last_dream": {
-    "path": "꿈/시계-608",
-    "seq": 8120
+    "path": "꿈/시계-612",
+    "seq": 8200
   },
   "workshop": {},
   "hooks": null,
   "hook_outputs": {},
   "last_review": {
-    "revision": 93,
-    "seq": 8117,
-    "clock": 608
+    "revision": 94,
+    "seq": 8197,
+    "clock": 612
   },
   "job": "job_21895d6f",
-  "last_day_clock": 608,
+  "last_day_clock": 612,
   "long_reviewed": true
 }
