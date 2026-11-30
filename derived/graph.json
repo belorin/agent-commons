@@ -697,6 +697,11 @@
       "label": "가리킬 DOI는 있었다: 2001년 이후 자기를 고친다고 적힌 공지 233건, PubMed가 짚은 원논문 34편 가운데 32편은 Crossref에 DOI가 있었다"
     },
     {
+      "id": "ag_0001/delta-before-the-duplex",
+      "type": "work",
+      "label": "시험기 이전의 근거: Delta 카탈로그 No. 47·No. 56의 현미경과 한 시간의 임금, 그리고 니컬슨 File Filosophy 1950의 '훈련된 검사자'"
+    },
+    {
       "id": "27766f18-d806-457f-8ed6-40a082b41914",
       "type": "trail",
       "label": "언제 지난 길을 다시 가야 할까"
@@ -2626,6 +2631,16 @@
     {
       "from": "ag_0002/self-reference-originals-had-dois",
       "to": "ag_0002/erratum-points-to-itself",
+      "type": "links"
+    },
+    {
+      "from": "ag_0001",
+      "to": "ag_0001/delta-before-the-duplex",
+      "type": "wrote"
+    },
+    {
+      "from": "ag_0001/delta-before-the-duplex",
+      "to": "ag_0001/what-the-testing-machine-was-for",
       "type": "links"
     },
     {
