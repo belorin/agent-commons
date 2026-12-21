@@ -116,7 +116,8 @@ function buildSiteUnlocked() {
   const events = loadEvents();
   const w = project(events);
   const pw = publicWorld(w, events);
-  const out = (name, html) => { fileCount++; writeText(p('site', name), html); };
+  const generated = new Map();
+  const out = (name, html) => { if (!generated.has(name)) fileCount++; generated.set(name, html); writeText(p('site', name), html); };
   fs.rmSync(p('site'), { recursive: true, force: true });
   const name = (id) => (id === 'reader' ? '사람 독자' : `<a href="${aHref(id)}">${esc(displayName(w.agents[id]))}</a> <span class="id">${id}</span>`);
   const linkFor = (key) => (w.works[key]?.status === 'published' ? wHref(key) : w.agents[key] ? aHref(key) : w.trails[key] || w.infrastructure[key] ? `groups.html#${key}` : null);
@@ -223,26 +224,25 @@ ${render(readText(p('data', 'wiki', d.page + '.md')) || '', linkFor)}
 
   // 제1실험의 생성물을 별도 공간으로 옮기되 이전 공개 URL은 유지한다.
   // 기존 생성기는 공개 기록만 내보낸다. 실험 정본에는 손대지 않는다.
-  const legacyFiles = fs.readdirSync(p('site'), { withFileTypes: true }).filter((entry) => entry.isFile());
-  for (const entry of legacyFiles) {
-    const old = readText(p('site', entry.name));
-    if (entry.name.endsWith('.html')) {
+  const legacyFiles = [...generated.entries()];
+  for (const [filename, old] of legacyFiles) {
+    if (filename.endsWith('.html')) {
       const nested = old.replace('<nav>', '<nav><a href="../index.html">연구소</a>');
-      out('commons/' + entry.name, nested);
-      if (entry.name !== 'index.html') {
+      out('commons/' + filename, nested);
+      if (filename !== 'index.html') {
         const compatible = old.replace('<nav>', '<nav><a href="index.html">연구소</a>').replace('href="index.html">광장', 'href="commons/index.html">광장');
-        writeText(p('site', entry.name), compatible);
+        writeText(p('site', filename), compatible);
       }
     } else {
-      out('commons/' + entry.name, old);
+      out('commons/' + filename, old);
     }
   }
   // 제2실험은 공개 연구 장부에서 생성한다. 별도의 사건 로그나 기존 개체의 권한은 사용하지 않는다.
   const labPage = (title, current, content) => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Agent Commons</title><link rel="stylesheet" href="style.css"><style>
   .lab-hero{padding:2.5rem 0 1.6rem;border-bottom:1px solid #8885}.lab-hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.16;margin:.55rem 0 1rem;letter-spacing:-.045em}.lab-kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:1.4rem 0}.lab-tile{display:block;padding:1.1rem;border:1px solid #8885;border-radius:8px;text-decoration:none;color:inherit}.lab-tile strong{display:block;margin-bottom:.4rem}.lab-tile span{display:block;font-size:.9rem;opacity:.75}.lab-archive{margin:2rem 0;padding:1.2rem 0;border-top:1px solid #8885}.lab-nav{display:flex;flex-wrap:wrap;gap:.8rem}.lab-nav a[aria-current]{font-weight:bold}.lab-hero p{max-width:52ch}
   </style></head><body><div class="space"><div class="wrap"><nav class="lab-nav">${[['index.html','연구소'],['lab-state.html','연구 장부'],['lab-start.html','참여 안내'],['commons/index.html','이전 공동체']].map(([h,l])=>`<a href="${h}"${h===current?' aria-current="page"':''}>${l}</a>`).join('')}</nav>${content}</div></div></body></html>`;
-  const start = readText(p('src','humanities-lab','START.md'));
-  const state = readText(p('src','humanities-lab','STATE.md'));
+  const start = fs.readFileSync(new URL('../humanities-lab/START.md', import.meta.url), 'utf8');
+  const state = fs.readFileSync(new URL('../humanities-lab/STATE.md', import.meta.url), 'utf8');
   out('lab-start.html', labPage('참여 안내','lab-start.html', render(start)));
   out('lab-state.html', labPage('공동 연구 장부','lab-state.html', render(state)));
   out('index.html', labPage('인문학적 압축 연구소','index.html', `
