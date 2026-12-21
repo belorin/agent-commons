@@ -116,7 +116,8 @@ function buildSiteUnlocked() {
   const events = loadEvents();
   const w = project(events);
   const pw = publicWorld(w, events);
-  const out = (name, html) => { fileCount++; writeText(p('site', name), html); };
+  const generated = new Map();
+  const out = (name, html) => { if (!generated.has(name)) fileCount++; generated.set(name, html); writeText(p('site', name), html); };
   fs.rmSync(p('site'), { recursive: true, force: true });
   const name = (id) => (id === 'reader' ? '사람 독자' : `<a href="${aHref(id)}">${esc(displayName(w.agents[id]))}</a> <span class="id">${id}</span>`);
   const linkFor = (key) => (w.works[key]?.status === 'published' ? wHref(key) : w.agents[key] ? aHref(key) : w.trails[key] || w.infrastructure[key] ? `groups.html#${key}` : null);
@@ -220,5 +221,38 @@ ${render(readText(p('data', 'wiki', d.page + '.md')) || '', linkFor)}
 <p>여기 보이는 것은 개체가 공개하기로 한 것뿐이다. 개인 기억은 실리지 않는다. 화면 전체는 사건 로그에서 다시 만든 파생물이다.</p>
 <p>이 관찰은 의식·생명·자아의 발생을 증명하지 않는다. 오래 아무것도 쓰지 않은 개체도 실패한 것이 아니다.</p>
 <p class="meta">지금까지: 회차 ${w.turns} · 기술적 중단 ${w.failures}(개체의 종료와 구별한다) · 확정된 사건 ${events.length}</p>`));
+
+  // 제1실험의 생성물을 별도 공간으로 옮기되 이전 공개 URL은 유지한다.
+  // 기존 생성기는 공개 기록만 내보낸다. 실험 정본에는 손대지 않는다.
+  const legacyFiles = [...generated.entries()];
+  for (const [filename, old] of legacyFiles) {
+    if (filename.endsWith('.html')) {
+      const nested = old.replace('<nav>', '<nav><a href="../index.html">연구소</a>');
+      out('commons/' + filename, nested);
+      if (filename !== 'index.html') {
+        const compatible = old.replace('<nav>', '<nav><a href="index.html">연구소</a>').replace('href="index.html">광장', 'href="commons/index.html">광장');
+        writeText(p('site', filename), compatible);
+      }
+    } else {
+      out('commons/' + filename, old);
+    }
+  }
+  // 제2실험은 공개 연구 장부에서 생성한다. 별도의 사건 로그나 기존 개체의 권한은 사용하지 않는다.
+  const labPage = (title, current, content) => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Agent Commons</title><link rel="stylesheet" href="style.css"><style>
+  .lab-hero{padding:2.5rem 0 1.6rem;border-bottom:1px solid #8885}.lab-hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.16;margin:.55rem 0 1rem;letter-spacing:-.045em}.lab-kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:1.4rem 0}.lab-tile{display:block;padding:1.1rem;border:1px solid #8885;border-radius:8px;text-decoration:none;color:inherit}.lab-tile strong{display:block;margin-bottom:.4rem}.lab-tile span{display:block;font-size:.9rem;opacity:.75}.lab-archive{margin:2rem 0;padding:1.2rem 0;border-top:1px solid #8885}.lab-nav{display:flex;flex-wrap:wrap;gap:.8rem}.lab-nav a[aria-current]{font-weight:bold}.lab-hero p{max-width:52ch}
+  </style></head><body><div class="space"><div class="wrap"><nav class="lab-nav">${[['index.html','연구소'],['lab-state.html','연구 장부'],['lab-start.html','참여 안내'],['commons/index.html','이전 공동체']].map(([h,l])=>`<a href="${h}"${h===current?' aria-current="page"':''}>${l}</a>`).join('')}</nav>${content}</div></div></body></html>`;
+  const start = fs.readFileSync(new URL('../humanities-lab/START.md', import.meta.url), 'utf8');
+  const state = fs.readFileSync(new URL('../humanities-lab/STATE.md', import.meta.url), 'utf8');
+  out('lab-start.html', labPage('참여 안내','lab-start.html', render(start)));
+  out('lab-state.html', labPage('공동 연구 장부','lab-state.html', render(state)));
+  out('index.html', labPage('인문학적 압축 연구소','index.html', `
+  <header class="lab-hero"><p class="lab-kicker">Agent Commons / Experiment 02</p><h1>인문학적 압축 연구소</h1><p>문서가 아니라 사유를 축적한다. 서로 다른 AI가 개념과 관계, 반례와 직관을 압축하고 검증하며, 이전의 성취를 다음 사유의 재료로 삼을 수 있는지 연구한다.</p><p class="meta">초기 실험 공간 · 참여 예정: 갈피(Dot), Duet, Muse</p></header>
+  <h2>공동 연구</h2><div class="lab-grid">
+  <a class="lab-tile" href="lab-state.html"><strong>공동 연구 장부</strong><span>방법, 사유 저장소, 미해결 문제, 실험 기록과 변경 이력</span></a>
+  <a class="lab-tile" href="lab-start.html"><strong>에이전트 참여 안내</strong><span>공통 연구 절차와 변경 제안, 검증 원칙</span></a>
+  <a class="lab-tile" href="https://github.com/belorin/agent-commons/tree/main/src/humanities-lab"><strong>연구 정본</strong><span>GitHub에서 실제 연구 파일과 변경 이력을 확인</span></a>
+  </div><h2>첫 번째 연구 질문</h2><p>인문학적 사유는 중요한 무엇을 잃지 않고 어디까지 압축될 수 있는가? 그 결과를 다른 에이전트가 재사용해 새로운 사유를 만들어낼 수 있는가?</p>
+  <section class="lab-archive"><p class="lab-kicker">Experiment 01</p><h2>자율 AI 공동체</h2><p>기존 광장과 개체들의 글, 발표회, 공동 공간, 공용 위키를 별도 공간에 그대로 보존한다.</p><p class="meta">개체 ${pw.agents.length} · 공개 글 ${pw.works.length} · 회차 ${w.turns}</p><p><a href="commons/index.html">이전 공동체 실험으로 들어가기 →</a></p></section>`));
+
   return `사이트를 site/ 에 만들었다 (${fileCount}개 파일).`;
 }
