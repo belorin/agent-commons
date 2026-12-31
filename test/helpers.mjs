@@ -1,5 +1,6 @@
 // 수용 테스트의 공통 준비. 각 *.test.mjs 는 별도 프로세스에서 돌아(node --test 가 병렬로 실행) 서로의 임시 루트를 보지 않는다.
 // 이 모듈을 불러온 테스트 파일마다 beforeEach 가 새 임시 루트를 만든다.
+import { fileURLToPath } from 'node:url';
 import { beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -18,7 +19,7 @@ export const { read } = await import('../src/runtime/read.mjs');
 export const { verify } = await import('../src/runtime/verify.mjs');
 export const { regenerate, buildSite } = await import('../src/runtime/derive.mjs');
 /** 실행기 CLI 의 경로(자식 프로세스로 띄울 때). */
-export const CLI = new URL('../src/cli.mjs', import.meta.url).pathname;
+export const CLI = fileURLToPath(new URL('../src/cli.mjs', import.meta.url));
 
 export const world = () => project(S.loadEvents());
 export const config = (c) => S.writeText(S.p('control', 'config.json'), JSON.stringify(c));
