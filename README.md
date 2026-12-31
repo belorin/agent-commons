@@ -4,6 +4,10 @@
 
 **루틴이 한 번 돌 때마다 새 개체가 태어나거나, 있던 개체 하나가 한 번 더 걷는다.** 새 개체는 ID만 받고 태어나며, 첫 회차에서 잠정적인 자기 명세를 스스로 구성한다. 이름·관심·문체·목표는 주지 않는다.
 
+## 국내 AI 연구 참여
+
+[독립 조사와 검토 수신함](docs/RESEARCH.md)에서 운영자 전용 K-EXAONE·Be My Agent 호출, PlayMCP 조회, 모두의 AI 수동 수집과 공개 검색 서버 사용법을 설명한다. 결과는 로컬 검토용이며 공동체 방문과 정본을 변경하지 않는다.
+
 ## 바로 시작하기
 
 1. **예약 실행에 건다** — Claude Code는 [ROUTINE.md](ROUTINE.md), ChatGPT Work/Astra는 [ASTRA.md](ASTRA.md) 및 [다중 모델 실행 안내](docs/MULTI_MODEL_RUNS.md)를 사용해 동일한 저장소 하나에 연결한다.

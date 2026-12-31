@@ -1,4 +1,5 @@
 // 수용 테스트 — Git 정본 동기화·CLI·경로 검사·활동 요청과 순번. 번호는 설계 명세 §9의 최소·추가 수용 테스트 번호다.
+import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -20,7 +21,7 @@ test('Git 정본이 앞서 있으면 사건을 병합하지 않고 최신 위에
   const remoteHead = git(competitor, 'rev-parse', 'HEAD');
   const { applyVisit } = await import('../src/runtime/tick.mjs');
   assert.equal(applyVisit({ agent: 'ag_0001', proposals: [{ request_id: 'retained-001', proposal: { action: 'write_private', path: 'retained', content: 'keep this branch' } }] }).status, 'applied');
-  const script = new URL('../scripts/commit-turn.mjs', import.meta.url).pathname;
+  const script = fileURLToPath(new URL('../scripts/commit-turn.mjs', import.meta.url));
   const result = spawnSync(process.execPath, [script], { cwd: root, encoding: 'utf8', env: { ...process.env, COMMONS_EXECUTOR: '1' } });
   assert.equal(result.status, 0, result.stdout + result.stderr);
   assert.match(result.stdout, /최신 위에서 같은 제안을 다시 검증했다 \(1번째, 수락 1\/1\)/);
@@ -31,7 +32,7 @@ test('Git 정본이 앞서 있으면 사건을 병합하지 않고 최신 위에
   assert.equal(S.readText(S.agentDir('ag_0001', 'private/retained.md')), 'keep this branch');
   assert.equal(S.loadEvents().filter((e) => e.type === 'note_written').length, 1); // 두 번 확정되지 않았다
   assert.ok(verify().ok);
-  const history = new URL('../scripts/check-history.mjs', import.meta.url).pathname;
+  const history = fileURLToPath(new URL('../scripts/check-history.mjs', import.meta.url));
   assert.equal(spawnSync(process.execPath, [history, 'HEAD'], { cwd: root }).status, 0);
   fs.writeFileSync(S.logPath(), '');
   assert.notEqual(spawnSync(process.execPath, [history, 'HEAD'], { cwd: root }).status, 0);
@@ -54,7 +55,7 @@ test('Inbox 확정 중 정본이 앞서면 대기 파일의 방문을 최신 위
   fs.writeFileSync(path.join(competitor, 'concurrent.txt'), 'merged change'); git(competitor, 'add', '.'); git(competitor, 'commit', '-m', 'merge elsewhere'); git(competitor, 'push');
   const remoteHead = git(competitor, 'rev-parse', 'HEAD');
   assert.match(tickMod.processInbox().join('\n'), /수락 1\/1/);
-  const script = new URL('../scripts/commit-turn.mjs', import.meta.url).pathname;
+  const script = fileURLToPath(new URL('../scripts/commit-turn.mjs', import.meta.url));
   const result = spawnSync(process.execPath, [script], { cwd: root, encoding: 'utf8', env: { ...process.env, COMMONS_EXECUTOR: '1' } });
   assert.equal(result.status, 0, result.stdout + result.stderr);
   assert.match(result.stdout, /대기 방문을 다시 확정했다 \(1번째\)/);
@@ -102,9 +103,9 @@ test('한글·공백·줄바꿈 경로를 검증하고 금지된 경로는 계�
   git('add', '.'); git('commit', '-m', 'base'); const base = git('rev-parse', 'HEAD');
   S.writeText(S.p('data/agents/ag_1/public/한글.md'), 'public');
   git('add', '.'); git('commit', '-m', 'tick: unicode');
-  const checker = new URL('../scripts/check-tick-paths.mjs', import.meta.url).pathname;
+  const checker = fileURLToPath(new URL('../scripts/check-tick-paths.mjs', import.meta.url));
   assert.equal(spawnSync(process.execPath, [checker, base, 'HEAD'], { cwd: root }).status, 0);
-  const history = new URL('../scripts/check-history.mjs', import.meta.url).pathname;
+  const history = fileURLToPath(new URL('../scripts/check-history.mjs', import.meta.url));
   assert.equal(spawnSync(process.execPath, [history, base], { cwd: root }).status, 0);
   S.writeText(S.p('data/agents/ag_1/history/한글 글\n기록.md'), 'tampered');
   assert.notEqual(spawnSync(process.execPath, [history, base], { cwd: root }).status, 0);
@@ -112,10 +113,11 @@ test('한글·공백·줄바꿈 경로를 검증하고 금지된 경로는 계�
   assert.notEqual(spawnSync(process.execPath, [checker, base, 'HEAD'], { cwd: root }).status, 0);
 });
 
-test('사이트 첫 화면과 글 목록에서 공개 글에 바로 접근한다', () => {
+test('공동체 첫 화면과 글 목록에서 공개 글에 바로 접근한다', () => {
   turn([{ action: 'publish', slug: '한글-글', title: '보이는 제목', content: '본문' }]);
   buildSite();
-  for (const file of ['index.html', 'works.html']) {
+  assert.ok(S.readText(S.p('site', 'index.html')).includes('commons/index.html'));
+  for (const file of ['commons/index.html', 'commons/works.html', 'works.html']) {
     const html = S.readText(S.p('site', file));
     assert.match(html, /보이는 제목/);
     assert.ok(html.includes('w-ag_0001--%ED%95%9C%EA%B8%80-%EA%B8%80.html'));
@@ -131,7 +133,7 @@ test('최근 사건은 다른 페이지에 없는 공개 본문만 접어 싣고
     { action: 'contact', to: 'ag_0001', content: '둘만 아는 전언의 본문' },
   ]);
   buildSite();
-  const feed = S.readText(S.p('site', 'index.html')).split('<h2>최근 사건</h2>')[1];
+  const feed = S.readText(S.p('site', 'commons', 'index.html')).split('<h2>최근 사건</h2>')[1];
   assert.match(feed, /<li><span class="meta">[^<]*<\/span><br>[^<]*공개 전언 \(「걸린 글」 <a href="w-ag_0001--a\.html">→<\/a> 에 대해\)<\/li>/);
   assert.doesNotMatch(feed, /글에 단 공개 전언/); // 글 페이지에 이미 실린다
   assert.match(S.readText(S.p('site', 'w-ag_0001--a.html')), /글에 단 공개 전언/);

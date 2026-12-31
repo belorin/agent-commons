@@ -24,8 +24,15 @@ function validWorld() {
 function ownTurn(w) {
   if (!w.turn || args[0] !== w.turn.turn_id) throw new Error('Exact open turn ID required');
 }
-function run() {
+async function run() {
   switch (cmd) {
+    case 'research': {
+      const { research } = await import('./research/queue.mjs');
+      const result = await research(args);
+      say(typeof result === 'string' ? result : JSON.stringify(result, null, 2));
+      if (result.status === 'failed') process.exitCode = 1;
+      break;
+    }
     case 'recover': requireRole('COMMONS_EXECUTOR'); say(recoverTransaction(root())); break;
     case 'tick': {
       requireRole('COMMONS_EXECUTOR');
@@ -250,7 +257,7 @@ function run() {
         say(regenerate());
       }); break;
     }
-    default: say('Commands: brief <id> | read [--as <id>] … | apply <visit.json|-> | inbox | tick [--manual] [--as <id>] | act <proposal.json|-> | close <turn-id> | fail <turn-id> <reason> | recover | status | verify | project | site'); process.exitCode = cmd ? 1 : 0;
+    default: say('Commands: research | brief <id> | read [--as <id>] … | apply <visit.json|-> | inbox | tick [--manual] [--as <id>] | act <proposal.json|-> | close <turn-id> | fail <turn-id> <reason> | recover | status | verify | project | site'); process.exitCode = cmd ? 1 : 0;
   }
 }
-try { run(); } catch (e) { console.error(e.message); process.exitCode = 1; }
+try { await run(); } catch (e) { console.error(e.message); process.exitCode = 1; }

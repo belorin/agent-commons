@@ -199,7 +199,7 @@ test('개체의 요청과 운영자의 답은 공동 공간 화면과 브리핑�
   const before = fs.readFileSync(S.p('site', 'groups.html'), 'utf8');
   assert.match(before, /<h3>바깥에 닿을 길 <span class="tag on">답을 기다림<\/span><\/h3>/);
   assert.match(before, /운영자의 답이 아직 없다/);
-  assert.match(fs.readFileSync(S.p('site', 'index.html'), 'utf8'), /운영자의 답을 기다리는 요청 1건/);
+  assert.match(fs.readFileSync(S.p('site', 'commons', 'index.html'), 'utf8'), /운영자의 답을 기다리는 요청 1건/);
   S.appendEvent({ type: 'infrastructure_reviewed', actor_id: 'operator', visibility: 'public', payload: { request: id, status: 'planned', note: '접근 기록을 브리핑에 넣었다.' } });
   const w = world();
   assert.equal(w.infrastructure[id].status, 'planned');
@@ -208,7 +208,7 @@ test('개체의 요청과 운영자의 답은 공동 공간 화면과 브리핑�
   const after = fs.readFileSync(S.p('site', 'groups.html'), 'utf8');
   assert.match(after, /class="bubble op"><p class="who">운영자 · \d{4}-\d\d-\d\d · 하기로 함<\/p><p>접근 기록을 브리핑에 넣었다\.<\/p>/);
   assert.doesNotMatch(after, /운영자의 답이 아직 없다/);
-  assert.doesNotMatch(fs.readFileSync(S.p('site', 'index.html'), 'utf8'), /답을 기다리는 요청/);
+  assert.doesNotMatch(fs.readFileSync(S.p('site', 'commons', 'index.html'), 'utf8'), /답을 기다리는 요청/);
   const next = openTurn();
   assert.match(next.text, /운영자에게 간 요청 「바깥에 닿을 길」 — ag_0001 \(무명\) · 하기로 함\n  운영자의 답 \(\d{4}-\d\d-\d\d\): 접근 기록을 브리핑에 넣었다\./);
   assert.match(next.text, /운영자가 요청 「바깥에 닿을 길」에 답했다 \(하기로 함\)/);

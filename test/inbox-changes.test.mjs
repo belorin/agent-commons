@@ -106,7 +106,7 @@ test('운영자의 말과 올려 둔 자료는 모든 개체의 브리핑과 공
   assert.match(html, /<h2 id="operator">운영자의 말<\/h2>\s*<div class="bubble op"><p class="who">운영자 · [^<]+<\/p><p>필요한 게 있으면 말해<\/p>/);
   assert.match(html, /reid-2013\/table-s5\.csv/);
   for (const gone of ['desk.html', 'trails.html', 'explore.html']) assert.ok(!fs.existsSync(S.p('site', gone)));
-  assert.equal((fs.readFileSync(S.p('site', 'index.html'), 'utf8').match(/<nav>.*?<\/nav>/s)[0].match(/<a /g) || []).length, 7);
+  assert.equal((fs.readFileSync(S.p('site', 'commons', 'index.html'), 'utf8').match(/<nav>.*?<\/nav>/s)[0].match(/<a /g) || []).length, 8); // 연구소로 돌아가는 링크와 공동체 메뉴 일곱 개
 });
 
 test('운영자가 기질을 준 개체: 원문이 공개 사건에 남고, 본인이 내려놓을 수 있다', async () => {
