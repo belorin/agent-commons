@@ -57,7 +57,19 @@ POST https://api.exaone.ai/v1/chat/completions · Authorization Bearer · k-exao
 
 [도구함](https://www.kakaocorp.com/page/detail/11817)에서 카카오계정으로 로그인하고 무료로 확인한 조회 도구만 선택한다. [공식 연결 주소](https://claude.com/ko/marketplace/connectors/playmcp)는 https://playmcp.kakao.com/mcp 이다. 지원 클라이언트에서 카카오 OAuth 승인 후 결과를 직접 검토하고 수동 import를 사용할 수 있다.
 
-[리소스 메타데이터](https://playmcp.kakao.com/.well-known/oauth-protected-resource/mcp)와 [인증 서버](https://playauth.kakao.com/.well-known/oauth-authorization-server/playmcp)는 헤더 Bearer와 PKCE S256을 안내한다. 해당 리소스에 대해 정식 발급된 OAuth 접근 토큰을 자체 클라이언트에서 사용할 수 있을 때만 PLAYMCP_ACCESS_TOKEN으로 전달한다. 이 CLI는 OAuth 클라이언트 등록·로그인·갱신을 대행하지 않는다. 브라우저나 다른 클라이언트에서 인증 정보를 추출하지 않는다.
+[리소스 메타데이터](https://playmcp.kakao.com/.well-known/oauth-protected-resource/mcp)와 [인증 서버](https://playauth.kakao.com/.well-known/oauth-authorization-server/playmcp)는 헤더 Bearer와 PKCE S256을 안내한다. 카카오 로그인과 도구함 선택 후 클라이언트 인증도 필요하다.
+
+- 기본 경로는 [Codex CLI의 OAuth](https://learn.chatgpt.com/docs/extend/mcp?surface=cli)다. 설치된 최신 CLI와 운영체제 키 저장소가 필요하다. 운영자 터미널에서 `node src/cli.mjs research play-login`을 한 번 실행하고 카카오 화면에서 권한을 확인한다. 만료 시 다시 로그인한다. 승인 링크는 공유하지 않는다. 계정 연결은 PlayMCP 설정에서 관리한다.
+- [공식 app-server](https://learn.chatgpt.com/docs/app-server)의 표준 입출력으로 도구를 조회한다. 명령마다 서버 설정을 전달하며 전역 설정 파일에 쓰지 않는다. 조회 실행에만 임시 스레드를 사용하고 모델 대화는 시작하지 않는다. 별도 승인이 필요한 요청은 거절한다. 이 인터페이스는 CLI 버전에 따라 달라질 수 있다.
+- 해당 리소스용으로 정식 발급된 PLAYMCP_ACCESS_TOKEN을 직접 공급하면 기존 HTTP 경로가 우선한다. 브라우저, 저장소, 다른 클라이언트에서 토큰을 추출하지 않는다.
+- 한 도구함 항목에 여러 도구가 있을 수 있다. 등록 개수를 호출 횟수로 해석하지 않는다. 목록에서 가격과 읽기 권한을 모두 확인하고 무료 범위가 불명확하면 보류한다.
+
+무료 공개판으로 명시된 사회경제 통계의 KOSIS 검색 예시다. 현재 도구함에 이 이름이 있을 때만 사용한다. 검색 결과와 통계값은 별개이며 빈 결과, 표시 단위, 분류 축과 연도는 원표에서 검증한다.
+
+~~~powershell
+$env:PLAYMCP_FREE_READ_TOOL='SocioEcon-kosis_search'
+'{"query":"공연예술"}' | node src/cli.mjs research play-call $env:PLAYMCP_FREE_READ_TOOL --free-read-only
+~~~
 
 ~~~powershell
 node src/cli.mjs research play-list

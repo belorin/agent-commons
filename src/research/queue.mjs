@@ -5,6 +5,7 @@ import { randomUUID } from 'node:crypto';
 import { isPaused } from '../runtime/store.mjs';
 import { field, model, prompt, parseResult, quota, request, body } from './providers.mjs';
 import { play } from './play.mjs';
+import { login, queryCodex } from './play-codex.mjs';
 
 const manual = ['adot', 'toktok', 'eeumcube', 'playmcp', 'market'];
 const providers = ['exaone', 'bma'];
@@ -66,13 +67,16 @@ export async function research([op, a, b, c], {
       return add({ provider: a, ...source, task: b, question: c, status: 'queued', attempts: 0, failures: [] });
     }
     if (isPaused()) throw Error('control/PAUSE');
-    if (op === 'play-list') return play(null, null, env, send);
+    if (op === 'play-login') return await login();
+    const query = (tool, raw) => env.PLAYMCP_ACCESS_TOKEN
+      ? play(tool, raw, env, send) : queryCodex(tool, raw, env);
+    if (op === 'play-list') return await query(null, null);
     if (op === 'play-call' && b === '--free-read-only') {
-      const evidence = await play(a, input(), env, send);
+      const evidence = await query(a, input());
       return add({ provider: 'playmcp', tool: a, evidence });
     }
     if (op !== 'run' || !providers.includes(a) || b !== '--own-free')
-      throw Error('research prompt|import|queue|run|quota|list|show|cancel|review|play-list|play-call — docs/RESEARCH.md');
+      throw Error('research prompt|import|queue|run|quota|list|show|cancel|review|play-login|play-list|play-call — docs/RESEARCH.md');
     const job = state.jobs.find(j => j.provider === a && j.status === 'queued');
     if (!job) return 'empty';
     const until = state.quota[a]?.until;

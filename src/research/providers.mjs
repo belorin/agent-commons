@@ -8,6 +8,7 @@ export const tasks = {
 };
 
 export function field(s, max = 2000) {
+  if (typeof s === 'string') s = s.replaceAll('\r\n', '\n');
   if (typeof s !== 'string' || !s.trim() || s.length > max || /[\x00-\x08\x0b-\x1f\x7f]/.test(s))
     throw Error('invalid text');
   return s.trim();

@@ -181,3 +181,43 @@ test('operator can withdraw queued questions and secrets cannot enter the inbox'
   await assert.rejects(call(['queue', 'exaone', 'prior', 'fake-key']), /credentials/);
   assert.equal((await call(['list'])).length, 1);
 });
+
+test('Codex keyring path: listed read-only tools only, no model turns or exposure of API keys', async () => {
+  const { queryCodex } = await import('../src/research/play-codex.mjs');
+  const { PassThrough } = await import('node:stream');
+  const { EventEmitter } = await import('node:events');
+  const methods = [];
+  let readOnlyHint = true;
+  const start = (_exe, flags, options) => {
+    assert.ok(flags.includes('mcp_oauth_credentials_store="keyring"'));
+    assert.equal(options.env.EXAONE_API_KEY, undefined);
+    const proc = Object.assign(new EventEmitter(), {
+      stdin: new PassThrough(), stdout: new PassThrough(), kill() { this.stdout.end(); },
+    });
+    proc.stdin.on('data', chunk => {
+      const { method, id, params } = JSON.parse(chunk);
+      methods.push(method);
+      if (!id) return;
+      const tool = { name: 'lookup', annotations: { readOnlyHint, destructiveHint: false } };
+      const server = { name: 'playmcp_research', authStatus: 'oAuth', serverCapabilities: { tools: {} }, tools: { lookup: tool } };
+      if (id === 3) assert.equal(params.ephemeral, true);
+      if (id === 4) assert.deepEqual(params.arguments, { query: '공연장' });
+      const result = [{}, { data: [server] }, { thread: { id: 'ephemeral' } },
+        { content: [{ type: 'text', text: 'unverified' }] }][id - 1];
+      proc.stdout.write(JSON.stringify({ id, result }) + '\n');
+    });
+    return proc;
+  };
+  const opts = { ...env, PLAYMCP_FREE_READ_TOOL: 'lookup' };
+  const raw = '{"query":"공연장"}\r\n';
+  await assert.rejects(queryCodex('other', raw, opts, start), /approved/);
+  assert.equal(methods.length, 0);
+  const evidence = await queryCodex('lookup', raw, opts, start);
+  assert.deepEqual(evidence.texts, ['unverified']);
+  assert.deepEqual(methods, ['initialize', 'initialized', 'mcpServerStatus/list', 'thread/start', 'mcpServer/tool/call']);
+  methods.length = 0;
+  readOnlyHint = false;
+  await assert.rejects(queryCodex('lookup', raw, opts, start), /read-only/);
+  assert.ok(!methods.includes('thread/start'));
+  assert.equal((await queryCodex(null, null, opts, start)).tools[0].readOnly, false);
+});
