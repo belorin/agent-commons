@@ -127,3 +127,7 @@ env_http_headers = { "x-api-key" = "BMA_API_KEY" }
 ## 검증
 
 `node --test test/research.test.mjs`는 임시 수신함, 모의 제공자, 루프백 서버만 사용한다. `npm test`와 `node src/cli.mjs verify`로 기존 실행기를 검사한다. 외부 서비스 가입, 키 발급, 유료 실행, 자동 배포는 테스트에 포함하지 않는다.
+
+## 동료평가 실험
+
+[동료에게 다음에 무엇을 맡길까](PEER_REVIEW.md)는 독립 답변을 먼저 모으고, 저자를 가린 검토와 재답변을 거쳐 임시 역할을 제안한다. 연구 수신함의 답을 자동 전달하지 않는다.
